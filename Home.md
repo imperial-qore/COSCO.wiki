@@ -22,9 +22,9 @@ System model figure
 This repository consists of the following wiki pages:
 1. COSCO implementation details
 2. Installation and environment setup
-3. Running Experiments
-  a. Simulation environment
-  b. Local Virtual Machines using VirtualBox and Vagrant
+3. Running Experiments <br>
+  a. Simulation environment <br>
+  b. Local Virtual Machines using VirtualBox and Vagrant <br>
   c. VLAN based setup on distributed physical testbed
 4. Writing your own scheduler
 5. Replication of results
