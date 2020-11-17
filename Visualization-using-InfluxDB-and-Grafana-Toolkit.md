@@ -2,10 +2,10 @@ Grafana is used in COSCO to visualize the host and  container utilization statis
 
 ## Setting up grafana in Windows:
 1.  Download Grafana tool from the following repository from [here](https://grafana.com/grafana/download?platform=windows). (Note: Choose Windows and  Edition: Opensource)
-2.Run the downloaded installer.
+2. Run the downloaded installer.
 3.To run Grafana, open your browser and go to the Grafana port ([http://localhost:3000/](http://localhost:3000/) is default) and then follow the instructions for further guidance at the [getting started page](https://grafana.com/docs/grafana/latest/getting-started/getting-started/).
-2. Connecting InfluxDB and Grafana: Open the Grafana dashboard using link [http://localhost:3000/](http://localhost:3000/), log in as default user (press the skip button). On the left pane, click on settings and click on add data source. Select Influxdb, provide information about your database name, port number etc.
-3. Creating dashboards or visualization graphs: Use the following json script
+4. Connecting InfluxDB and Grafana: Open the Grafana dashboard using link [http://localhost:3000/](http://localhost:3000/), log in as default user (press the skip button). On the left pane, click on settings and click on add data source. Select Influxdb, provide information about your database name, port number etc.
+5. Creating dashboards or visualization graphs: Use the following json script
 ```json
 {
   "annotations": {
