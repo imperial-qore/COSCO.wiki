@@ -24,8 +24,8 @@ The basic architecture of COSCO has two main packages: <br>
 
 ## Navigating this wiki
 This repository consists of the following wiki pages:
-1. (COSCO implementation details)[https://github.com/imperial-qore/COSCO/wiki/COSCO-Implementation-details]
-2. (Installation and environment setup)[https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup]
+1. [COSCO implementation details](https://github.com/imperial-qore/COSCO/wiki/COSCO-Implementation-details)
+2. [Installation and environment setup](https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup)
 3. Running Experiments <br>
   a. Simulation environment <br>
   b. Local Virtual Machines using VirtualBox and Vagrant <br>
