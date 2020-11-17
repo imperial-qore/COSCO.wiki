@@ -1,5 +1,7 @@
 Welcome to the wiki page of the Coupled-Simulation and Container Orchestration Framework (COSCO). This GitHub repository contains all the implementation details, setup instructions and result generation in the paper (link).
 
+<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/COSCO.jpg" width="900" align="middle">
+
 ## Abstract
 COSCO is an AI based coupled-simulator with a framework for container orchestration in fog environments.  It's a simple python based software solution, where academics or industrialists  can develop, simulate, test and deploy their scheduling policies. 
 
