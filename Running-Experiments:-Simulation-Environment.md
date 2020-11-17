@@ -3,22 +3,22 @@
 To run experiments on COSCO simulation:
 1. Prepare main.py by modifying the global simulation parameters (line 59), as shown in the figure:
 <p align="center">
-<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/0.png" width="500" align="middle">
+<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/0.png"  align="middle">
 </p>
 
 2. Select the scheduling algorithm to run (line 96). For example, to run random scheduler use *RandomScheduler()*. To run GOBI scheduler use *GOBIScheduler(‘energy_latency’+str(HOSTS))*
 <p align="center">
-<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/1.png" width="900" align="middle">
+<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/1.png"  align="middle">
 </p>
 
 3. Set datacenter (line  85). Currently the simulator supports *SimpleFog*, *BitbrainFog* and *AzureFog* datacenter characteristics.
 <p align="center">
-<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/2.png" width="500" align="middle">
+<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/2.png"  align="middle">
 </p>
 
 4. Set workload generator (line 92). Currently supports a simple workload generator (*SWSD*) and BitBrain workload traces (*BWGD*).
 <p align="center">
-<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/3.png" width="500" align="middle">
+<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/3.png"  align="middle">
 </p>
 
 5. Run main.py
