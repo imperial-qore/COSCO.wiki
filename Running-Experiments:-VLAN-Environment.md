@@ -16,7 +16,13 @@ Mark all the servers information as a list in a servers field in VLAN_config.jso
 </p>
 
 
-To run experiments on COSCO framework:
+## Requriements from VLAN setup
+* All agents should run Ubuntu 18.04 LTS
+* All agents should have kernel 4.15.xx 
+* Server and agents should be able to communicate visa flask API on port 8081
+* SSH should be using discoverable IP in a VLAN and SSH should using public-private key pair
+
+## Running Experiments
 1. Prepare main.py by modifying the global simulation parameters (line 59), as shown in the figure:
 <p align="center">
 <img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/0.png"  align="middle">
