@@ -37,9 +37,9 @@ Enable WSL and restart system.
 ```powershell
 powershell.exe -ExecutionPolicy Bypass ‘framework/install_scripts/install_wsl.ps1’
 ```
-Install InfluxDB from [here](https://dl.influxdata.com/influxdb/releases/influxdb-1.8.3_windows_amd64.zip) to the directory *C:/Program Files/InfluxDB/* and copy *framework/install_scripts/influxdb.conf* to the installation path of InfluxDB.
-Install Vagrant from [here](https://releases.hashicorp.com/vagrant/2.2.10/vagrant_2.2.10_x86_64.msi).
-Install VirtualBox from [here](https://download.virtualbox.org/virtualbox/6.0.24/VirtualBox-6.0.24-139119-Win.exe).
+Install InfluxDB from [here](https://dl.influxdata.com/influxdb/releases/influxdb-1.8.3_windows_amd64.zip) to the directory *C:/Program Files/InfluxDB/* and copy *framework/install_scripts/influxdb.conf* to the installation path of InfluxDB. <br>
+Install Vagrant from [here](https://releases.hashicorp.com/vagrant/2.2.10/vagrant_2.2.10_x86_64.msi). <br>
+Install VirtualBox from [here](https://download.virtualbox.org/virtualbox/6.0.24/VirtualBox-6.0.24-139119-Win.exe). <br>
 ```powershell
 copy framework/install_scripts/ssh_keys/id_rsa %HOMEPATH%/.ssh/
 copy framework/install_scripts/ssh_keys/id_rsa.pub %HOMEPATH%/.ssh/
