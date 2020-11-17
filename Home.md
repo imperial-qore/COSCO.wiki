@@ -3,7 +3,7 @@ Welcome to the wiki page of the Coupled-Simulation and Container Orchestration F
 <img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/COSCO.jpg" width="900" align="middle">
 
 ## Abstract
-COSCO is an AI based coupled-simulator with a framework for container orchestration in fog environments.  It's a simple python based software solution, where academics or industrialists  can develop, simulate, test and deploy their scheduling policies. 
+COSCO is an AI based coupled-simulation and container orchestration framework for integrated Edge, Fog and Cloud Computing Environments.  It's a simple python based software solution, where academics or industrialists  can develop, simulate, test and deploy their scheduling policies. 
 
 ## Advantages of COSCO
 1. Hassle free development of AI based scheduling algorithms in integrated edge, fog and cloud infrastructures.
