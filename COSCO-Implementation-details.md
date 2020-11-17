@@ -11,7 +11,7 @@ The hosts are created/simulated using the *Datacenter* class which provides a li
 | Folder/File                             | Utility 		              
 | -------------------------------------- | --------------------------- 
 | **install.py**			 | This is the automated installation script for the fog broker which installs the required python packages using pip. It sets up the required software packages including VirtualBox, Vagrant, Ansible, InfluxDB and WSL (in Windows systems). It also sets us secured SSH keys communication among fog agents.
-| **main.py* 			| This is the main entry point to the implementation which runs the simulation or execution of tasks in a physical environment. It uses pre-implemented schedulers, datacenter configurations, workload models and database modules to simulate/execute fog tasks.
+| **main.py** 			| This is the main entry point to the implementation which runs the simulation or execution of tasks in a physical environment. It uses pre-implemented schedulers, datacenter configurations, workload models and database modules to simulate/execute fog tasks.
 | **grapher.py** 		| This generates comparative graphs for the raw traces saved as Stats objects in the *all_datasets* directory and saves them in the *results* directory.
 | **simulator/Simulator.py** 	| This is the implementation of the Simulator class which allocates new workloads, determines if allocation/migration is possible, executes event driven simulation and destroys completed workload.
 | **simulator/container/Container.py** | This is the implementation of a simulated container object with IPS, RAM, Disk and Bandwidth time-series models.
