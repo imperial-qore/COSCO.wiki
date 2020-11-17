@@ -12,7 +12,8 @@ COSCO is an AI based coupled-simulator with a framework for container orchestrat
 6. Real time metrics monitoring, logging and consolidated graph generation using custom Stats logger.
 
 The basic architecture of COSCO has two main packages:
-**Simulator:** It's a discrete event simulator and runs in a standalone system.
+
+**Simulator:** It's a discrete event simulator and runs in a standalone system. <br>
 **Framework:** It’s a kind of tool to test the scheduling algorithms in a physical(real time) fog/cloud environment with real world applications.
 
 ## System Model
