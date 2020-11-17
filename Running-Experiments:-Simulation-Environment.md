@@ -21,8 +21,8 @@ To run experiments on COSCO simulation:
 <img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/3.png"  align="middle">
 </p>
 
-5. Run main.py
+5. Run main.py (Same command in Linux/Windows)
 ```bash
-python main.py (Same command in Linux/Windows)
+python main.py 
 ```
 All results would be stored in *logs/* folder. The *.pk* file in *logs/\*/* directory is the same as *all_datasets/simulator/$ALGO/\*.pk* where $ALGO is the algorithm. 
