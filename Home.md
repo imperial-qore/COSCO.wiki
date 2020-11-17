@@ -32,7 +32,7 @@ This repository consists of the following wiki pages:
   c. [VLAN based setup on distributed physical testbed](https://github.com/imperial-qore/COSCO/wiki/Running-Experiments:-VLAN-Environment)
 4. Writing your own scheduler
 5. [Replication of results](https://github.com/imperial-qore/COSCO/wiki/Replicating-results)
-6. Visualization using InfluxDB and Grafana toolkit.
+6. [Visualization using InfluxDB and Grafana toolkit](https://github.com/imperial-qore/COSCO/wiki/Visualization-using-InfluxDB-and-Grafana-Toolkit)
 
 
 ## License
