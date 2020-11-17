@@ -27,7 +27,7 @@ This repository consists of the following wiki pages:
 1. [COSCO implementation details](https://github.com/imperial-qore/COSCO/wiki/COSCO-Implementation-details)
 2. [Installation and environment setup](https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup)
 3. Running Experiments <br>
-  a. Simulation environment <br>
+  a. [Simulation environment](https://github.com/imperial-qore/COSCO/wiki/Running-Experiments:-Simulation-Environment) <br>
   b. Local Virtual Machines using VirtualBox and Vagrant <br>
   c. VLAN based setup on distributed physical testbed
 4. Writing your own scheduler
