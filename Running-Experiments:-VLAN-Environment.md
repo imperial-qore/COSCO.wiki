@@ -26,7 +26,7 @@ Mark all the servers information as a list in a servers field in VLAN_config.jso
 ## Steps before running experiments
 * Set environment type based on VMs/PMs of Datacenter object. Line 83 in main.py as either of *Virtual* or *Physical*.
 * Update *VLAN_config.json* based on environment.
-* Implement power models required in *VLAN_config.json* or set from existing models in *metrics/Powermodels/*.
+* Implement power models required in *VLAN_config.json* or set from existing models in *metrics/powermodels/*.
 * Update based on arch the instructions in *framework/server/scripts/instructions_arch.json* (Optional).
 * Update SLA requirement based on application requirements in *framework/workload/\*.py*.
 
