@@ -7,8 +7,7 @@ Running Experiments: Vagrant Environment
 <img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/vagrant.png" width="500" align="middle">
 </p>
 
-
-To run experiments on COSCO framework:
+## Running Experiments
 1. Prepare main.py by modifying the global simulation parameters (line 59), as shown in the figure:
 <p align="center">
 <img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/0.png"  align="middle">
