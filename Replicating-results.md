@@ -1,5 +1,5 @@
-Replicating Results
-**Prerequisite:** Follow the instructions on the [Installation and Environment Setup Page](https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup). Download the dataset folder from [here]() and save it in the repo folder. 
+**Prerequisite:** Follow the instructions on the [Installation and Environment Setup Page](https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup). Download the dataset folder from [here](https://drive.google.com/file/d/1vcP1izhco_13zw_67YnyUsgnSloTp-cv/view?usp=sharing) and save it in the repo folder. 
+
 ## Experimental setup
 To run the experiments we used a setup with the fog server in London, UK. We had 4 Azure B2s and 2 Azure B4ms in Azure London UK datacenter and 2 Azure B4ms and 2 Azure B8ms virtual machines in Azure East US datacenter.
 
@@ -24,7 +24,7 @@ Similarly, for simulator run the following with different schedulers:
 ```bash
 $ python main.py
 ```
-Save the pickle file generated in logs viz *logs/\*/\*.pk* to *all_datasets/simulator/$Algo/\*.pk*, where $Algo is the name of the scheduling algorithm which is one of *A3C*, *GA*, *GOBI*, *GOBI2*, *LR-MMT*, *MAD-MC*, and  *POND*.
+Save the pickle file generated in logs viz *logs/\*/\*.pk* to *all_datasets/simulator/$Algo/\*.pk*, where $Algo is the name of the scheduling algorithm which is one of *A3C*, *GA*, *GOBI*, *GOBI2*, *LR-MMT*, *MAD-MC*, and *POND*.
 
 ## Generating graphs
 To generate graphs make sure you have *all_datasets* folder in the repo. Run the following command:
