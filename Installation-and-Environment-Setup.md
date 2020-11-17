@@ -49,7 +49,7 @@ copy framework/install_scripts/ssh_keys/id_rsa.pub %HOMEPATH%/.ssh/
 
 The experiments in the paper were conducted using the following setup.
 
-**Software details**:
+**Software details**: <br>
 Operating System: Windows 10 /Linux(Tested in Ubuntu 18.20 LTS) <br>
 Runtime or programming environment: Python 3.7. <br>
 Infrastructure Management softwares: Ansible 2.0, Influxdb, Grafana, Vagrant, VirtualBox <br>
