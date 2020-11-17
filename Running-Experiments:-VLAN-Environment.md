@@ -21,6 +21,7 @@ Mark all the servers information as a list in a servers field in VLAN_config.jso
 * All agents should have kernel 4.15.xx 
 * Server and agents should be able to communicate visa flask API on port 8081
 * SSH should be using discoverable IP in a VLAN and SSH should using public-private key pair
+* All agents should have username as 'ansible'
 
 ## Running Experiments
 1. Prepare main.py by modifying the global simulation parameters (line 59), as shown in the figure:
