@@ -50,15 +50,15 @@ copy framework/install_scripts/ssh_keys/id_rsa.pub %HOMEPATH%/.ssh/
 The experiments in the paper were conducted using the following setup.
 
 **Software details**:
-Operating System: Windows 10 /Linux(Tested in Ubuntu 18.20 LTS)
-Runtime or programming environment: Python 3.7.
-Infrastructure Management softwares: Ansible 2.0, Influxdb, Grafana, Vagrant, VirtualBox
-Container engine and Migration: Docker 19.2 or higher and CRIU 3.6 
+Operating System: Windows 10 /Linux(Tested in Ubuntu 18.20 LTS) <br>
+Runtime or programming environment: Python 3.7. <br>
+Infrastructure Management softwares: Ansible 2.0, Influxdb, Grafana, Vagrant, VirtualBox <br>
+Container engine and Migration: Docker 19.2 or higher and CRIU 3.6  <br>
 PIP Packages: Refer requirements.txt
 
-**Hardware details of fog broker**:
-CPU: Intel i7 10700k
-RAM: 64 GB 3200 MHz RAM
-Disk: PCI Gen4 SSD
-GPU: NVidia GeForce RTX 3080.
+**Hardware details of fog broker**: <br>
+CPU: Intel i7 10700k <br>
+RAM: 64 GB 3200 MHz RAM <br>
+Disk: PCI Gen4 SSD <br>
+GPU: NVidia GeForce RTX 3080. 
 
