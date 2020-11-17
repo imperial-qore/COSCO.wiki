@@ -1,6 +1,6 @@
 **Prerequisite:** Follow the instructions on the [Installation and Environment Setup Page](https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup). 
 
-To run experiments on COSCO simulation:
+## Running Experiments
 1. Prepare main.py by modifying the global simulation parameters (line 59), as shown in the figure:
 <p align="center">
 <img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/0.png"  align="middle">
