@@ -18,7 +18,7 @@ The basic architecture of COSCO has two main packages: <br>
 **Framework:** It’s a kind of tool to test the scheduling algorithms in a physical(real time) fog/cloud environment with real world applications.
 
 ## System Model
-System model figure
+<img src="https://github.com/imperial-qore/COSCO/blob/master/wiki/system_model.PNG" width="900" align="middle">
 
 ## Navigating this wiki
 This repository consists of the following wiki pages:
