@@ -1,4 +1,3 @@
-Running Experiments: Vagrant Environment
 **Prerequisite:** Follow the instructions on the [Installation and Environment Setup Page](https://github.com/imperial-qore/COSCO/wiki/Installation-and-Environment-Setup). 
 
 **VLAN:** It’s Virtual LAN environment consists of a group of heterogeneous systems such as desktops, RPi, cloud VMs that persist in a single VPN.
