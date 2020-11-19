@@ -17,7 +17,7 @@ Mark all the servers information as a list in a servers field in VLAN_config.jso
 
 ## Requirements from VLAN setup
 * All agents should run Ubuntu 18.04 LTS
-* All agents should have kernel 4.15.xx 
+* All agents should have kernel 4.15.xx. (For Azure, you can setup kernel by running *debug/azure_downgrade_kernel.sh* script in host machines).
 * Server and agents should be able to communicate visa flask API on port 8081
 * SSH should be using discoverable IP in a VLAN and SSH should using public-private key pair
 * All agents should have username as 'ansible'
