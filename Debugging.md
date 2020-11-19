@@ -1,4 +1,4 @@
-To debug, use the following.
+To debug, use the following commands or logs.
 
 ## Fog Broker
 
