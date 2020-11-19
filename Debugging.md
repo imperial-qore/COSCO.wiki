@@ -19,5 +19,5 @@ sudo cat /var/log/syslog
 ```
 or use the jounral control comand to see errors in flask service.
 ```bash
- journalctl -u flask.service
+journalctl -u flask.service
 ```
