@@ -28,6 +28,7 @@ This repository consists of the following wiki pages:
 4. Writing your own scheduler
 5. [Replication of results](https://github.com/imperial-qore/COSCO/wiki/Replicating-results)
 6. [Visualization using InfluxDB and Grafana toolkit](https://github.com/imperial-qore/COSCO/wiki/Visualization-using-InfluxDB-and-Grafana-Toolkit)
+7. [Debugging](https://github.com/imperial-qore/COSCO/wiki/Debugging)
 
 
 ## License
