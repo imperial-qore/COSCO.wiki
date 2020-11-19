@@ -1,4 +1,4 @@
-To debug, use the following commands or logs.
+When running the framework in a VLAN setup you can debug the execution of the workloads using the following commands or reading the log files as described below.
 
 ## Fog Broker
 
