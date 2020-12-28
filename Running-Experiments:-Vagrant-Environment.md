@@ -45,3 +45,12 @@ For multiple series of experiments, creating and destroying VMs is not time effi
 * 3 = Use the existing environment for the experiment and then destroy the existing environment.
 Thus, for the first time use mode 1, then use mode 2 till you are running experiments (to not destroy the setup) and finally use model 3 to use the existing environment and destroy it at the end of the experiments.
 
+## Known Errors
+
+1. If setting up the vagrant environment gives the following error, change the `BASE_IPS` in `framework/datacenter/Datacenter_Setup.py` so that it does not overlap with the host IP address:
+```
+The specified host network collides with a non-hostonly network!
+This will cause your specified IP to be inaccessible. Please change
+the IP or name of your host only network so that it no longer matches that of
+a bridged or non-hostonly network.
+```
