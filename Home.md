@@ -17,6 +17,9 @@ The basic architecture of COSCO has two main packages: <br>
 **Simulator:** It's a discrete event simulator and runs in a standalone system. <br>
 **Framework:** It’s a kind of tool to test the scheduling algorithms in a physical(real time) fog/cloud environment with real world applications.
 
+## Step-by-step video course
+A detailed course on using the COSCO framework for deep learning based scheduling (deep surrogate optimization and co-simulation) in fog environments is available as a [youtube playlist](https://www.youtube.com/playlist?list=PLN_nzHzuaOBQijEwy2Fy8c09-dWYVe4XO).
+
 ## Navigating this wiki
 This repository consists of the following wiki pages:
 1. [COSCO implementation details](https://github.com/imperial-qore/COSCO/wiki/COSCO-Implementation-details)
@@ -25,7 +28,7 @@ This repository consists of the following wiki pages:
   a. [Simulation environment](https://github.com/imperial-qore/COSCO/wiki/Running-Experiments:-Simulation-Environment) <br>
   b. [Local Virtual Machines using VirtualBox and Vagrant](https://github.com/imperial-qore/COSCO/wiki/Running-Experiments:-Vagrant-Environment) <br>
   c. [VLAN based setup on distributed physical testbed](https://github.com/imperial-qore/COSCO/wiki/Running-Experiments:-VLAN-Environment)
-4. Writing your own scheduler
+4. [Writing your own scheduler](https://www.youtube.com/watch?v=EMSTxn5Ig0U&list=PLN_nzHzuaOBQijEwy2Fy8c09-dWYVe4XO&index=4).
 5. [Replication of results](https://github.com/imperial-qore/COSCO/wiki/Replicating-results)
 6. [Visualization using InfluxDB and Grafana toolkit](https://github.com/imperial-qore/COSCO/wiki/Visualization-using-InfluxDB-and-Grafana-Toolkit)
 7. [Debugging](https://github.com/imperial-qore/COSCO/wiki/Debugging)
