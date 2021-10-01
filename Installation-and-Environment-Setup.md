@@ -1,3 +1,10 @@
+## Gitpod Setup
+You can use our prebaked Gitpod workspace using using the below link
+
+   <a href="https://gitpod.io/#https://github.com/imperial-qore/COSCO/">
+    <img src="https://gitpod.io/button/open-in-gitpod.svg" alt="Open in gitpod">
+  </a>
+
 ## Prerequisites
 The broker should have python-3.7 or higher with pip. To install python use the following commands in Ubuntu.
 ```bash
