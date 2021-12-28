@@ -51,6 +51,13 @@ Install VirtualBox from [here](https://download.virtualbox.org/virtualbox/6.0.24
 copy framework/install_scripts/ssh_keys/id_rsa %HOMEPATH%/.ssh/
 copy framework/install_scripts/ssh_keys/id_rsa.pub %HOMEPATH%/.ssh/
 ```
+## Install packages
+Ubuntu and windows
+```console
+python3 -m pip install matplotlib scikit-learn
+python3 -m pip install -r requirements.txt
+python3 -m pip install torch==1.7.1+cpu torchvision==0.8.2+cpu -f https://download.pytorch.org/whl/torch_stable.html
+```
 
 ## Setup used to generate results in paper
 
